@@ -1,0 +1,6 @@
+{
+  "name": "TabletSasta",
+  "description": "Indian tablet shopping marketplace prototype featuring new, refurbished, and used tablets in INR with Hindi and English support, specification comparison, verified demo sellers, affiliate links, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
